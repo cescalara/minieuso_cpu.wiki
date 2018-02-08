@@ -1,6 +1,4 @@
 
-# Install
-
 1. Set up the CPU hardware with a keyboard, screen and working ethernet connection
 
 2. Download and install the Debian amd64 Standard Desktop from a bootable USB. Follow the default options and install onto the 32 GB flash storage of the CPU.
@@ -43,7 +41,7 @@ cd /home/software/CPU/CPUsetup/
 ```
 date
 ```
-* if the time is incorrect, use:
+* if the time is incorrect, use, for example:
 ```
 hwclock --set --date “2016-10-04 09:41:50” --utc
 hwclock --hctosys
